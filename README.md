@@ -27,6 +27,12 @@ An AI chatbot that lets you upload a PDF and chat with it. Ask questions and get
 5. When a question is asked, relevant chunks are retrieved
 6. The LLM generates an answer using those chunks
 
+
+
+<a href="#readme"><img src="./Screenshot%202026-12-18%20112608.png" width="100%" alt="RAG screenshot" /></a>
+</div>
+
+
 ## Setup
 
 Clone the repository:
